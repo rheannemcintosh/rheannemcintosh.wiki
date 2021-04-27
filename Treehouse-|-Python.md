@@ -8,3 +8,4 @@ Please find below a list of the tracks I've completed or are in the progress of 
 
 ## Repositories
 * [The Monty Python Tickets System](https://github.com/rheannemcintosh/th-monty-python-tickets)
+* [Shopping List Application](https://github.com/rheannemcintosh/th-basic-shopping-list)
