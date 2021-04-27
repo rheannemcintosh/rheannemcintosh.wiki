@@ -1,5 +1,3 @@
-# Learning Python with Treehouse
-
 ## Tracks
 * [Beginning Python](https://teamtreehouse.com/tracks/beginning-python)
 * [Intermediate Python](https://teamtreehouse.com/tracks/intermediate-python)
