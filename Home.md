@@ -6,7 +6,7 @@ This is still a work in progress, but this will eventually act as a useful link 
 Treehouse is an online technology school which offers a range of courses in design and development to allow users to gain coding skills for a career in the tech industry. I've personally been a user of Treehouse since 2013, and I appreciate all they have taught me in the past 8 years. You can find out more about Treehouse [here](https://teamtreehouse.com/home).
 
 ### My Treehouse Repositories
-* [Python]()
+* [Python](https://github.com/rheannemcintosh/rheannemcintosh/wiki/Treehouse-%7C-Python)
 
 <!--
 ## About Me
