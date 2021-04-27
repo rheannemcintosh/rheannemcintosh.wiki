@@ -1,3 +1,5 @@
+Please find below a list of the tracks I've completed or are in the progress of completing in Python with Treehouse. As well as any repositories and projects I've created through my journey!
+
 ## Tracks
 * [Beginning Python](https://teamtreehouse.com/tracks/beginning-python)
 * [Intermediate Python](https://teamtreehouse.com/tracks/intermediate-python)
