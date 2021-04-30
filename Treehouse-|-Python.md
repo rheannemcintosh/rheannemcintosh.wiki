@@ -10,3 +10,4 @@ Please find below a list of the tracks I've completed or are in the progress of 
 * [The Monty Python Tickets System](https://github.com/rheannemcintosh/th-monty-python-tickets)
 * [Shopping List Application](https://github.com/rheannemcintosh/th-basic-shopping-list)
 * [Thieves RPG](https://github.com/rheannemcintosh/th-thieves-rpg)
+* [Yatzy](https://github.com/rheannemcintosh/th-yatzy)
