@@ -1,3 +1,6 @@
+# README Template (Tutorial Project)
+A README Template for any projects that are created from following a tutorial. This is intended for personal use, but anyone is free to use it!
+
 <!-- Repository Name | Repository Icon --> 
 ## Sample Repository Name :sunglasses:
 
