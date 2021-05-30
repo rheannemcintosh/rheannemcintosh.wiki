@@ -29,7 +29,8 @@ The initial work was completed by following along with the ... tutorial, with so
 :black_square_button: Update Wiki
 
 <!-- Create Next Steps or Archive -->
-:black_square_button: Create Next Steps 
+:black_square_button: Create Next Steps
+ 
 :black_square_button: Archive Repository
 
 <!-- Repository Next Steps -->
